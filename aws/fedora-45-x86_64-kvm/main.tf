@@ -2,7 +2,7 @@ module "aws" {
   source = "../_base"
 
   name                  = "fedora-45-x86_64-kvm"
-  ami                   = "<placeholder>"
+  ami                   = "ami-07202833a13dad2fd"
   instance_types        = ["m8i.large", "r8i.large"]
   nested_virtualization = true
   internal_network      = var.internal_network

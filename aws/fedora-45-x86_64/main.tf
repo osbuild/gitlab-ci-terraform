@@ -2,7 +2,7 @@ module "aws" {
   source = "../_base"
 
   name                 = "fedora-45-x86_64"
-  ami                  = "<placeholder>"
+  ami                  = "ami-07202833a13dad2fd"
   instance_types       = ["t3.large", "m8i-flex.large", "m8azn.large", "m6idn.large", "m5dn.large", "t2.large", "m8id.large", "m5zn.large", "m5d.large", "r5n.large", "r5b.large", "r5a.large", "r5d.large"]
   internal_network     = var.internal_network
   job_name             = var.job_name
