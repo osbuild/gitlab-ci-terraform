@@ -1,16 +1,17 @@
 module "aws" {
   source = "../_base"
 
-  name                 = "rhel-10.4-nightly-x86_64"
-  ami                  = "ami-027f2d9652a3ffd52"
-  instance_types       = ["t3.large", "m8i-flex.large", "m8azn.large", "m6idn.large", "m5dn.large", "t2.large", "m8id.large", "m5zn.large", "m5d.large", "r5n.large", "r5b.large", "r5a.large", "r5d.large"]
-  internal_network     = var.internal_network
-  job_name             = var.job_name
-  project              = var.project
-  branch               = var.branch
-  pipeline_id          = var.pipeline_id
-  pipeline_source      = var.pipeline_source
-  iam_instance_profile = var.iam_instance_profile
+  name                  = "rhel-10.4-nightly-x86_64-kvm"
+  ami                   = "ami-027f2d9652a3ffd52"
+  instance_types        = ["m8i.large", "r8i.large"]
+  nested_virtualization = true
+  internal_network      = var.internal_network
+  job_name              = var.job_name
+  project               = var.project
+  branch                = var.branch
+  pipeline_id           = var.pipeline_id
+  pipeline_source       = var.pipeline_source
+  iam_instance_profile  = var.iam_instance_profile
 }
 
 variable "internal_network" {
