@@ -2,7 +2,7 @@ module "aws" {
   source = "../_base"
 
   name                 = "rhel-10.4-nightly-aarch64"
-  ami                  = "ami-034a3ed93ea1e7b5a"
+  ami                  = "ami-068c6c31f99ab8da3"
   instance_types       = ["m8gn.large", "im4gn.large", "m8gd.large", "r8gd.large", "i4g.large", "r7gd.large", "i8g.large"]
   internal_network     = var.internal_network
   job_name             = var.job_name
