@@ -2,7 +2,7 @@ module "aws" {
   source = "../_base"
 
   name                  = "rhel-8.10-ga-x86_64-kvm"
-  ami                   = "ami-0b52086da2c1d9968"
+  ami                   = "ami-0c8d75f9fd7373b62"
   instance_types        = ["m8i.large", "r8i.large"]
   nested_virtualization = true
   internal_network      = var.internal_network
